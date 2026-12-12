@@ -1,22 +1,25 @@
-# ☁️  Cloud DevOps Engineer and Architect
+## Guilherme Cosme
 
-### About me
+Staff Engineer at **Itaú Unibanco**, working on the bank's AWS cloud platform in São Paulo, Brazil.
 
-A cloud computing and DevOps enthusiast focusing on innovation and efficiency through automations. Passionate about building high availability architectures.
+I co-founded the bank's AWS foundation: multi-account architecture, Transit Gateway networking and the serverless Python tools that run the platform. Today I own compute and database products (EC2, Lambda, Systems Manager, load balancers, Step Functions) and the Terraform modules other teams consume through their CI/CD pipelines.
 
-### Tech Stack
+**What I work on**
 
-- 🛠 Languages & Framework: Python, Javascript, .NET
-- ⛏ Interest: Cloud, Software Devlopment, Serverless
+- Cloud networking: Transit Gateway, Direct Connect, BGP, PrivateLink, load balancing (NLB, ALB, F5 BIG-IP)
+- Platform engineering: multi-account landing zones, Terraform modules, self-service tooling
+- Software: Python (Lambda, boto3, FastAPI), Go
+- Containers: Kubernetes, EKS, ECS
+- Now going deeper into the platform and network side of AI model inference
 
+**Certifications**
 
-### Portfolio
+10x AWS Certified, including Solutions Architect Professional and DevOps Engineer Professional · Linux Foundation KCNA and CNPA
 
-> *pending...*
+**Education**
 
+Postgraduate in AI Scientist (FIAP PosTech) · MBA in Cloud Engineering and Architecture (FIAP)
 
-![](https://visitor-badge.laobi.icu/badge?page_id=guillecosme.guillecosme)
+**Elsewhere**
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=guillecosme&show_icons=true&theme=tokyonight)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=guillecosme&theme=tokyonight)
+[LinkedIn](https://www.linkedin.com/in/cosmeguilherme/) · [Kine](https://kineapp.com.br), a journaling app for people in psychotherapy that I'm building
